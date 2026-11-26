@@ -1,0 +1,5 @@
+{
+  "url": "https://example.com",
+  "custom_css": "/* contoh: sembunyikan banner */ .banner, .cookie-notice { display: none !important; }",
+  "custom_js": ""
+}

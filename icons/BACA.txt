@@ -1,0 +1,1 @@
+Taruh gambar ikon di sini (PNG/JPG, persegi, minimal 512x512), lalu isi kolom ikon dengan icons/namafile.png
