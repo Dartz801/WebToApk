@@ -254,10 +254,10 @@ public class MainActivity extends AppCompatActivity {
         WindowInsetsControllerCompat ctrl =
                 WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
         ctrl.setAppearanceLightStatusBars(isLightColor(brand));
-        setImmersive(config.optBoolean("fullscreen", false));
+        applyImmersive(config.optBoolean("fullscreen", false));
     }
 
-    private void setImmersive(boolean on) {
+    private void applyImmersive(boolean on) {
         WindowInsetsControllerCompat ctrl =
                 WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
         if (on) {
@@ -478,7 +478,7 @@ public class MainActivity extends AppCompatActivity {
             fullscreenContainer.addView(view, new FrameLayout.LayoutParams(
                     FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
             fullscreenContainer.setVisibility(View.VISIBLE);
-            setImmersive(true);
+            applyImmersive(true);
             setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
         }
 
@@ -490,7 +490,7 @@ public class MainActivity extends AppCompatActivity {
             customView = null;
             if (customViewCallback != null) customViewCallback.onCustomViewHidden();
             customViewCallback = null;
-            setImmersive(config.optBoolean("fullscreen", false));
+            applyImmersive(config.optBoolean("fullscreen", false));
             setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED);
         }
 
